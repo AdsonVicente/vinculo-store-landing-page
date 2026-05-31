@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Vínculo Store | Estilo e Qualidade</title>
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #f6f6f6;
+        }
+
+        .font-serif {
+            font-family: 'Cinzel', serif;
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(45deg, #BF953F, #AA771C);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .shimmer {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .shimmer::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.2) 50%, rgba(255, 255, 255, 0) 100%);
+            transform: rotate(45deg);
+            animation: shimmer 4s infinite;
+        }
+
+        @keyframes shimmer {
+            0% {
+                transform: translate(-100%, -100%) rotate(45deg);
+            }
+
+            100% {
+                transform: translate(100%, 100%) rotate(45deg);
+            }
+
+
+
+        }
+
+
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fafaf9;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.8s ease, visibility 0.8s;
+        }
+
+        .loader-content {
+            text-align: center;
+        }
+
+        .loader-title {
+            font-family: 'Cinzel', serif;
+            font-size: 1.5rem;
+            letter-spacing: 0.5rem;
+            color: #AA771C;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 2px solid #AA771C;
+            width: 0;
+            animation: typing 2s steps(15) forwards, blink 0.7s infinite;
+        }
+
+        .loader-bar-container {
+            width: 200px;
+            height: 2px;
+            background: #e7e5e4;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 0 auto;
+        }
+
+        .loader-bar {
+            width: 0%;
+            height: 100%;
+            background: linear-gradient(45deg, #BF953F, #AA771C);
+            animation: progress 2.5s ease-in-out forwards;
+        }
+
+        @keyframes typing {
+            from {
+                width: 0
+            }
+
+            to {
+                width: 100%
+            }
+        }
+
+        @keyframes blink {
+            50% {
+                border-color: transparent
+            }
+        }
+
+        @keyframes progress {
+            0% {
+                width: 0%
+            }
+
+            100% {
+                width: 100%
+            }
+        }
+
+        .loaded #preloader {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .carousel-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: #f5f5f4;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body class="text-gray-900">
+
+    <!-- 2. TELA DE CARREGAMENTO (ADICIONE LOGO APÓS O <body>) -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-title">Vínculo Store</div>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-lg mx-auto min-h-screen flex flex-col items-center px-6 py-12">
+
+        <!-- Header com Logo -->
+        <header class=" text-center" data-aos="fade-down">
+            <img src="vinculo-logo.png" alt="Vínculo Store" class="w-64 mx-auto  drop-shadow-lg">
+        </header>
+
+        <!-- Botões de Ação -->
+        <main class="w-full space-y-6 mb-12" data-aos="fade-up">
+            <!-- WhatsApp Dinâmico -->
+            <a href="https://wa.me/5579998638630?text=Olá%20Vínculo%20Store%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20produtos."
+                class="shimmer flex items-center justify-between bg-black text-white p-5 rounded-2xl shadow-xl hover:scale-[1.02] transition-transform">
+                <div>
+                    <span class="block font-serif text-lg italic">Atendimento Personalizado</span>
+                    <span class="text-xs text-gray-400">Fale conosco: (79) 9 9863-8630</span>
+                </div>
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                        d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.89 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.743-.981z" />
+                </svg>
+            </a>
+
+        </main>
+
+        <!-- Galeria em Carrossel -->
+        <section class="w-full mt-4" data-aos="fade-up">
+            <h3 class="font-serif font-bold text-lg text-center mb-4">Galeria de Produtos</h3>
+            <div class="relative">
+                <div id="carousel" class="overflow-hidden rounded-2xl shadow-md h-[320px] md:h-[420px] bg-white">
+                    <div class="carousel-track flex transition-transform duration-500 h-full">
+                        <!-- Substitua o src abaixo pelas imagens reais -->
+                        <div class="carousel-slide w-full flex-shrink-0 h-full">
+                            <img src="/imagem1.jpeg" alt="Roupa 1" class="w-full h-full ">
+                        </div>
+                        <div class="carousel-slide w-full flex-shrink-0 h-full">
+                            <img src="/imagem2.jpeg" alt="Roupa 2" class="w-full h-full ">
+                        </div>
+                        <div class="carousel-slide w-full flex-shrink-0 h-full">
+                            <img src="/imagem3.jpeg" alt="Roupa 3" class="w-full h-full ">
+                        </div>
+                        <div class="carousel-slide w-full flex-shrink-0 h-full">
+                            <img src="/imagem4.jpeg" alt="Roupa 4" class="w-full h-full ">
+                        </div>
+                        <div class="carousel-slide w-full flex-shrink-0 h-full">
+                            <img src="/imagem5.jpeg" alt="Roupa 5" class="w-full h-full ">
+                        </div>
+                        <div class="carousel-slide w-full flex-shrink-0 h-full">
+                            <img src="/imagem6.jpeg" alt="Roupa 6" class="w-full h-full ">
+                        </div>
+                    </div>
+                </div>
+                <!-- Controles -->
+                <button id="prev"
+                    class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 rounded-full p-2 shadow hover:bg-white">
+                    ‹
+                </button>
+                <button id="next"
+                    class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 rounded-full p-2 shadow hover:bg-white">
+                    ›
+                </button>
+            </div>
+        </section>
+
+        <!-- Seção: O Diferencial (O que nos torna únicos) -->
+        <section class="w-full space-y-6" data-aos="fade-up">
+            <div class="bg-white p-8 rounded-[2.5rem] shadow-sm border border-stone-100">
+                <h2 class="text-xl font-serif mb-4 gold-gradient-text font-bold text-center">Moda com Propósito</h2>
+                <p class="text-gray-600 text-sm leading-relaxed text-center mb-8">
+                    Na <strong>Vínculo Store</strong>, acreditamos que se vestir bem é uma forma de expressão. Nossa
+                    curadoria une o guarda-roupa feminino e masculino em um só lugar, focando em três pilares
+                    essenciais:
+                </p>
+
+                <div class="grid grid-cols-1 gap-4">
+                    <div class="flex items-start gap-4 p-3 rounded-xl hover:bg-stone-50 transition-colors">
+                        <span class="text-xl">✨</span>
+                        <div>
+                            <h3 class="font-bold text-xs uppercase tracking-wider">Estilo Atemporal</h3>
+                            <p class="text-[11px] text-gray-500">Peças que transcendem tendências passageiras.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4 p-3 rounded-xl hover:bg-stone-50 transition-colors">
+                        <span class="text-xl">💎</span>
+                        <div>
+                            <h3 class="font-bold text-xs uppercase tracking-wider">Qualidade Premium</h3>
+                            <p class="text-[11px] text-gray-500">Tecidos selecionados para maior durabilidade e
+                                conforto.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4 p-3 rounded-xl hover:bg-stone-50 transition-colors">
+                        <span class="text-xl">🏷️</span>
+                        <div>
+                            <h3 class="font-bold text-xs uppercase tracking-wider">Preço Justo</h3>
+                            <p class="text-[11px] text-gray-500">O melhor da moda acessível sem abrir mão do luxo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Endereço -->
+        <section class="w-full mt-12 text-center" data-aos="zoom-in">
+            <h2 class="text-[10px] font-bold uppercase tracking-widest text-stone-400 mb-2">Onde nos encontrar</h2>
+            <p class="text-sm text-gray-600 mb-4">
+                Tobias Barreto - SE<br>
+                <span class="text-xs text-gray-400 font-light italic">Venha conhecer nossa loja física</span>
+            </p>
+        </section>
+
+        <footer class="mt-auto pt-10 text-[9px] text-stone-400 uppercase tracking-[0.3em]">
+            &copy; 2026 Vínculo Store
+        </footer>
+    </div>
+    <!-- 3. SCRIPT PARA DESATIVAR O PRELOADER -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Inicializa animações e gerencia preloader
+        window.addEventListener('load', function () {
+            // Pequeno delay para garantir que a barra chegue em 100% visivelmente
+            setTimeout(() => {
+                document.body.classList.add('loaded');
+                const pre = document.getElementById('preloader');
+                if (pre) pre.style.display = 'none';
+                AOS.init({ duration: 1000, once: true });
+            }, 1200);
+        });
+
+        // CARROSSEL SIMPLES
+        (function () {
+            const track = document.querySelector('.carousel-track');
+            const slides = Array.from(track.children);
+            const prev = document.getElementById('prev');
+            const next = document.getElementById('next');
+            let index = 0;
+            const total = slides.length;
+
+            // garante que cada slide ocupe 100% do contêiner
+            function updateSizes() {
+                const carousel = document.getElementById('carousel');
+                const width = carousel.clientWidth;
+                slides.forEach(s => s.style.width = width + 'px');
+                moveTo(index);
+            }
+
+            function moveTo(i) {
+                index = (i + total) % total;
+                const width = slides[0].clientWidth || 0;
+                track.style.transform = `translateX(${-index * width}px)`;
+            }
+
+            prev.addEventListener('click', () => moveTo(index - 1));
+            next.addEventListener('click', () => moveTo(index + 1));
+
+            // autoplay
+            let autoplay = setInterval(() => moveTo(index + 1), 3500);
+            [prev, next].forEach(btn => btn.addEventListener('mouseenter', () => clearInterval(autoplay)));
+            [prev, next].forEach(btn => btn.addEventListener('mouseleave', () => autoplay = setInterval(() => moveTo(index + 1), 3500)));
+
+            window.addEventListener('resize', updateSizes);
+            // inicializar tamanhos após pequenas carregamento
+            setTimeout(updateSizes, 100);
+        })();
+    </script>
+</body>
+
+</html>
